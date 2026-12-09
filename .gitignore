@@ -3,3 +3,7 @@ __pycache__/
 .DS_Store
 # The download ZIP is attached to the GitHub release, not committed.
 Allo-*.zip
+
+# Generated sources and the release ZIP (attached to the GitHub release)
+build/
+AlloWide-*.zip
